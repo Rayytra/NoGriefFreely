@@ -1,0 +1,62 @@
+
+enable-protections: true
+
+tnt-behaviour:
+  enable-protection: true 
+  breakable-blocks:
+    - TNT
+    - TNT_MINECART
+    - END_CRYSTAL
+    - STONE
+    - DEEPSLATE
+    - TUFF
+    - GRANITE
+    - DIORITE
+    - ANDESITE
+    - DIRT
+    - GRAVEL
+    - NETHERRACK
+    - BASALT
+    - BLACKSTONE
+    - END_STONE
+
+crystal-behaviour:
+  enable-protection: true
+  breakable-blocks:
+    - TNT
+    - TNT_MINECART
+    - END_CRYSTAL
+    - NETHERRACK
+    - BASALT
+    - BLACKSTONE
+    - END_STONE
+
+anchor-behaviour:
+  enable-protection: true
+  breakable-blocks: []
+
+wither-behaviour:
+  enable-protection: true
+  first-distance: 48
+  extra-distance: 16
+  max-checks: 3
+  max-rating: 5
+  build-blocks:
+    - "*_BED"
+    - "*_DOOR"
+    - "*_TRAPDOOR"
+    - "*_STAIRS"
+    - "*_SLAB"
+    - GLASS
+    - "*_GLASS"
+    - GLASS_PANE
+    - "*_GLASS_PANE"
+    - "*_WOOL"
+    - "*_CONCRETE"
+    - CRAFTING_TABLE
+    - FURNACE
+    - BARREL
+    - LANTERN
+    - BRICKS
+    - STONE_BRICKS
+    - "*TORCH"

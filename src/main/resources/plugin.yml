@@ -1,0 +1,18 @@
+main: io.github.rayytra.nogrieffreely.NoGriefFreely
+version: ${version}
+name: NoGriefFreely
+author: Rayytra
+description: A comprehensive anti grief plugin that still lets you do stuff freely :3
+api-version: '26.1.2'
+
+commands:
+  nogrieffreely:
+    aliases: [ngf]
+    description: NoGriefFreely commands
+    usage: "Usage: /<command> <help|info|reload>"
+    permission: nogrieffreely.commands
+
+permissions:
+  nogrieffreely.commands:
+    description: Lets someone use the /nogrieffreely or /ngf command.
+    default: op

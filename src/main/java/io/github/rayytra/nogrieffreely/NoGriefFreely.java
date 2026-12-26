@@ -40,7 +40,7 @@ public class NoGriefFreely extends JavaPlugin {
     public void sendInfo(CommandSender sender) {
         sender.sendRichMessage("<green>" + "-".repeat(35));
         sender.sendRichMessage("<green>" + getPluginMeta().getDisplayName());
-        sender.sendRichMessage("<green> By" + String.join(", ", getPluginMeta().getAuthors()));
+        sender.sendRichMessage("<green> By " + String.join(", ", getPluginMeta().getAuthors()));
         sender.sendRichMessage("");
         sender.sendRichMessage("<green>" + getPluginMeta().getDescription());
         sender.sendRichMessage("<green>" + "-".repeat(35));

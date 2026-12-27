@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "io.github.rayytra.nogrieffreely"
-version = "1.0.1"
+version = "1.0.0"
 
 val serverVersion = "26.3"
 val oldestVersion = "26.1.2"

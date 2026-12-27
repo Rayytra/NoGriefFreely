@@ -24,7 +24,7 @@ Three explosion categories:
 >- `enable-protection: true/false` Enables the protection for the explosive category, makes blocks not in `breakable-blocks` immune to the explosive category
 >- `breakable-blocks: ` Lists blocks that are breakable by the explosive category
 
-**`wither-behaviour`** category:
+**`wither-behaviour`** category:\
 Withers don't spawn near builds set by these settings,
 - `enable-protection: true/false` Enables protection against withers
 - `first-distance: 48` How many blocks to look in every direction
